@@ -173,3 +173,7 @@ Thanks to **NETWORKWALKS** and **Waqas Karim (CCIE)** for the learning opportuni
 ## Disclaimer
 
 This repository is for educational and authorized assessment documentation. All activities must remain within the written scope and rules of the training engagement. Sensitive information must not be disclosed. Only evidence-backed observations are presented; unverified outcomes are explicitly labeled.
+
+
+DHAIRAY KANOJIIA
+
